@@ -12,6 +12,12 @@
         "image",
         "photo"
     ],
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/MLindenhofer/silverstripe-elemental-baseobject"
+        }
+        ],
     "authors": [
         {
             "name": "Dynamic",
@@ -20,8 +26,8 @@
         }
     ],
     "require": {
-        "dnadesign/silverstripe-elemental": "^5",
-        "dynamic/silverstripe-elemental-baseobject": "^5"
+        "dnadesign/silverstripe-elemental": "^6",
+        "dynamic/silverstripe-elemental-baseobject": "dev-dev-cms6"
     },
     "require-dev": {
         "silverstripe/recipe-testing": "^3"
